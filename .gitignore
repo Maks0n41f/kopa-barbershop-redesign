@@ -1,0 +1,5 @@
+# Publish only the website itself. Working files, backups and the call script stay local.
+*
+!.gitignore
+!index.html
+!README.md
